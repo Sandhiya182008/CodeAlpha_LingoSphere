@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#1E3A8A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6FD"
+textColor = "#0F1E46"
+linkColor = "#2563EB"
+borderColor = "#E6EAF6"
+baseRadius = "0.875rem"
+buttonRadius = "0.625rem"
+showWidgetBorder = true
+paddingTop = "1.75rem"
+paddingBottom = "2.25rem"
+baseFontSize = 15
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+headingFontSizes = ["1.85rem", "1.35rem", "1.1rem", "0.95rem", "0.875rem", "0.75rem"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
