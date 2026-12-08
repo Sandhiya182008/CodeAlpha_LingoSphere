@@ -1,6 +1,8 @@
 # LingoSphere – Multilingual Language Translation Tool
 
-A clean, beginner-friendly web application built with **Python** and **Streamlit** for translating words, sentences, and short paragraphs across 12 languages using **Google Translate's public translation endpoint** via Python's `requests` library.
+## 🌐 Live Demo
+
+**Live Application:** https://lingosphere-92jg.onrender.com
 
 > **Note:** LingoSphere does **not** use a custom-trained machine learning model. It connects to Google's public translation endpoint (`https://translate.googleapis.com/translate_a/single`), requires an active internet connection, and enforces a **500-character limit** per translation request.
 
