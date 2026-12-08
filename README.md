@@ -1,8 +1,11 @@
-# LingoSphere – Multilingual Language Translation Tool
+# **LingoSphere – Multilingual Language Translation Tool**
 
-## 🌐 Live Demo
+## **🌐 Live Demo**
 
-**Live Application:** https://lingosphere-92jg.onrender.com
+**Try LingoSphere here:** [Launch LingoSphere](https://lingosphere-92jg.onrender.com/)
+
+LingoSphere is a multilingual language translation tool built using Python and Streamlit, supporting translation across 12 languages. It integrates Google Translate to provide fast and convenient text translation with support for sentences and paragraphs.
+
 
 > **Note:** LingoSphere does **not** use a custom-trained machine learning model. It connects to Google's public translation endpoint (`https://translate.googleapis.com/translate_a/single`), requires an active internet connection, and enforces a **500-character limit** per translation request.
 
